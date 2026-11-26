@@ -1,0 +1,24 @@
+{
+  "name": "radar-fiscal",
+  "version": "1.0.0",
+  "description": "Monitor de Notas Técnicas, Schemas XML e notícias fiscais (NF-e, NFC-e, MDF-e, NFS-e).",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dry-run": "node src/index.js --dry-run",
+    "fontes": "node src/index.js --listar",
+    "testar-notificacao": "node src/index.js --testar-notificacao",
+    "resumo-semanal": "node src/index.js --resumo-semanal",
+    "amostra": "node --env-file=.env src/index.js --amostra=5",
+    "local": "node --env-file=.env src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

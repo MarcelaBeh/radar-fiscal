@@ -1,0 +1,92 @@
+name: Radar Fiscal
+
+on:
+  schedule:
+    # O GitHub agenda em UTC. Brasília = UTC-3:
+    #   10h, 15h e 20h UTC = 07h, 12h e 17h em Brasília (a cada 5 horas, seg–sex).
+    # Quer também sábado/domingo? Troque "1-5" por "*". Quer "de 5 em 5 horas" cravado? Use "0 */5 * * *".
+    - cron: '0 10,15,20 * * 1-5'
+    # Resumo semanal: sexta, 17h30 em Brasília.
+    - cron: '30 20 * * 5'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Teste: baixa e mostra o que enviaria, mas NÃO envia nem grava o estado'
+        type: boolean
+        default: false
+      testar_notificacao:
+        description: 'Só envia uma mensagem de teste para Discord/Telegram'
+        type: boolean
+        default: false
+      resumo_semanal:
+        description: 'Envia agora o resumo dos últimos 7 dias'
+        type: boolean
+        default: false
+
+# Necessário para o commit automático de data/state.json.
+# (Se o push for negado: Settings > Actions > General > Workflow permissions > "Read and write".)
+permissions:
+  contents: write
+
+# Nunca duas execuções ao mesmo tempo (evita conflito de push no state.json).
+concurrency:
+  group: radar-fiscal
+  cancel-in-progress: false
+
+jobs:
+  monitorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --omit=dev
+
+      - name: Executar o monitor
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          AGENDAMENTO: ${{ github.event.schedule }}
+          IN_DRY_RUN: ${{ inputs.dry_run }}
+          IN_TESTAR: ${{ inputs.testar_notificacao }}
+          IN_RESUMO: ${{ inputs.resumo_semanal }}
+        run: |
+          ARGS=""
+          if [ "$IN_TESTAR" = "true" ]; then
+            ARGS="--testar-notificacao"
+          elif [ "$IN_RESUMO" = "true" ] || [ "$AGENDAMENTO" = "30 20 * * 5" ]; then
+            ARGS="--resumo-semanal"
+          fi
+          if [ "$IN_DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          echo "node src/index.js $ARGS"
+          node src/index.js $ARGS
+
+      # Só commita se o conteúdo REALMENTE mudou (o JSON é determinístico: sem novidade = sem diff).
+      # `always()`: mesmo que o passo acima termine com erro, registra mudanças de saúde das fontes.
+      - name: Gravar estado (somente se houve mudança)
+        if: ${{ always() && inputs.dry_run != true && inputs.testar_notificacao != true }}
+        run: |
+          if [ -z "$(git status --porcelain -- data/state.json)" ]; then
+            echo "Sem alterações em data/state.json - nada para commitar."
+            exit 0
+          fi
+          git config user.name "radar-fiscal[bot]"
+          git config user.email "radar-fiscal-bot@users.noreply.github.com"
+          git add data/state.json
+          git commit -m "chore(estado): atualiza data/state.json"
+          for tentativa in 1 2 3; do
+            if git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+            echo "Push falhou (tentativa $tentativa); tentando de novo..."
+            sleep 5
+          done
+          echo "::error::Não foi possível publicar data/state.json"
+          exit 1
