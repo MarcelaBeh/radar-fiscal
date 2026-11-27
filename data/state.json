@@ -622,6 +622,18 @@
           "tipo": "Release de biblioteca",
           "titulo": "OpenAC.Net.NFSe.Nacional v1.6.0",
           "visto": "2026-11-26"
+        },
+        "tag:github.com,2008:Repository/695707444/v1.6.1": {
+          "data": "2026-11-27",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://github.com/OpenAC-Net/OpenAC.Net.NFSe.Nacional/releases/tag/v1.6.1",
+          "revisao": "",
+          "rotulo": "v1.6.1",
+          "tipo": "Release de biblioteca",
+          "titulo": "OpenAC.Net.NFSe.Nacional v1.6.1",
+          "visto": "2026-11-27"
         }
       }
     },
