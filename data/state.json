@@ -200,6 +200,18 @@
           "tipo": "Notícia",
           "titulo": "Atualizações da Nota Técnica 013/2026 na EFD-Contribuições: A Transição para a CBS em 2027",
           "visto": "2026-11-26"
+        },
+        "https://blog.tecnospeed.com.br/?p=37569": {
+          "data": "2026-11-27",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/split-payment-no-boleto/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "Split payment no boleto: como CBS e IBS serão separados no pagamento do boleto",
+          "visto": "2026-11-27"
         }
       }
     },
@@ -2681,69 +2693,64 @@
     "nfse-atualizacoes": {
       "itens": {
         "atualizacao-2026-03-13": {
-          "base": true,
           "data": "2026-03-13",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "c4ab860517",
+          "revisao": "e42756470e",
           "rotulo": "Produção",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
         },
         "atualizacao-2026-04-24": {
-          "base": true,
           "data": "2026-04-24",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "484220df0f",
+          "revisao": "c8339601f6",
           "rotulo": "Produção",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
         },
         "atualizacao-2026-07-01": {
-          "base": true,
           "data": "2026-07-01",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "b94e66f97d",
+          "revisao": "1d88614c21",
           "rotulo": "Produção",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
         },
         "atualizacao-2026-08-03": {
-          "base": true,
           "data": "2026-08-03",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "49f0c23082",
+          "revisao": "fe77598777",
           "rotulo": "Produção",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
         },
         "atualizacao-2026-08-10": {
-          "base": true,
           "data": "2026-08-10",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "621d5822c4",
+          "revisao": "59ecd7189b",
           "rotulo": "Produção",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
         },
         "atualizacao-2026-09-28": {
           "base": true,
@@ -2759,43 +2766,52 @@
           "visto": "2026-11-26"
         },
         "atualizacao-2026-10-20": {
-          "base": true,
           "data": "2026-10-20",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "452da4fcb1",
+          "revisao": "2d30dd2fb3",
           "rotulo": "Produção Restrita",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção Restrita)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
         },
         "atualizacao-2026-10-31": {
-          "base": true,
           "data": "2026-10-31",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "c1e6d2eebb",
+          "revisao": "77a21ab752",
           "rotulo": "Produção",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
         },
         "atualizacao-2026-11-25": {
-          "base": true,
           "data": "2026-11-25",
           "docs": [
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "4b735dfee2",
+          "revisao": "6dc87a93f5",
           "rotulo": "Produção Restrita",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção Restrita)",
-          "visto": "2026-11-26"
+          "visto": "2026-11-27"
+        },
+        "atualizacao-2026-11-27": {
+          "data": "2026-11-27",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
+          "revisao": "739e25ffb1",
+          "rotulo": "Produção Restrita",
+          "tipo": "Implantação",
+          "titulo": "NFS-e Nacional: implantação (Produção Restrita)",
+          "visto": "2026-11-27"
         }
       }
     },
