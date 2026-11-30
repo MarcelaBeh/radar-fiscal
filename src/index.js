@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 import { fontes as TODAS_AS_FONTES, PRIORIDADE_ALTA } from './sources.js';
 import { baixar } from './http.js';
 import {
-  carregarEstado, salvarEstado, compararFonte, atualizarSaude, itensRecentes,
+  carregarEstado, salvarEstado, compararFonte, atualizarSaude, itensRecentes, removerFontesOrfas,
 } from './state.js';
 import { enviarAlertas, enviarResumo, canaisConfigurados, CORES } from './notifier.js';
 import { agruparAlertas, alertaEmLote, criarAlerta, deduplicar, enriquecer, filtrarItens } from './pipeline.js';
@@ -229,6 +229,8 @@ async function main() {
   const arquivoEstado = args.estado ? path.resolve(args.estado) : ARQUIVO_ESTADO;
   const hoje = dataIsoBR();
   const estado = await carregarEstado(arquivoEstado);
+  const removidas = removerFontesOrfas(estado, new Set(TODAS_AS_FONTES.map((f) => f.id)));
+  if (removidas.length) log(`🧹 Fontes que não existem mais no sources.js saíram do estado: ${removidas.join(', ')}`);
   if (args.resumoSemanal) return comandoResumoSemanal(estado, hoje, args.dryRun);
 
   const primeiraExecucao = Object.keys(estado.fontes).length === 0;

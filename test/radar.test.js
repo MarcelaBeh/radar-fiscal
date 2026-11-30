@@ -13,7 +13,7 @@ import {
 import {
   lista, feed, pagina, identNota, identPacote, atualizacoesNfse, linkDownloadSvrs, textoLimpo, resumoDoParagrafo, idPorLink,
 } from '../src/extractors.js';
-import { compararFonte, atualizarSaude, itensRecentes } from '../src/state.js';
+import { compararFonte, atualizarSaude, itensRecentes, removerFontesOrfas } from '../src/state.js';
 import { agruparAlertas, criarAlerta, deduplicar } from '../src/pipeline.js';
 import {
   lotesDiscord, mensagensTelegram, escaparHtml, enviarAlertas,
@@ -253,6 +253,19 @@ test('saúde: avisa uma vez no limiar, não gera commits depois e avisa a recupe
   assert.equal(passo(undefined), null);
   passo('x'); passo(undefined); // falha transitória que se recupera antes do limiar: sem aviso
   assert.deepEqual(estado.saude, {});
+});
+
+test('estado: fonte apagada do sources.js sai do estado (e do resumo semanal); desligada fica', () => {
+  const estado = {
+    fontes: { ativa: { itens: { 1: item('1', '', { data: '2026-11-28', visto: '2026-11-29' }) } }, apagada: { itens: { 2: item('2', '', { data: '2026-11-28', visto: '2026-11-29' }) } } },
+    saude: { apagada: { falhas: 1 }, ativa: { falhas: 1 } },
+  };
+  // "desligada" continua no sources.js (só enabled:false), então o id é conhecido e o estado dela é preservado
+  const removidas = removerFontesOrfas(estado, new Set(['ativa', 'desligada']));
+  assert.deepEqual(removidas, ['apagada']);
+  assert.deepEqual(Object.keys(estado.fontes), ['ativa']);
+  assert.deepEqual(Object.keys(estado.saude), ['ativa']);
+  assert.equal(itensRecentes(estado, 7, '2026-11-30').length, 1);
 });
 
 test('resumo semanal: usa data de publicação, ignora baseline sem data e funde duplicatas', () => {

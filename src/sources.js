@@ -323,9 +323,6 @@ export const fontes = [
   // -------------------------------------------------------------------------
   // Outras bibliotecas e agregadores (sinal complementar, prioridade baixa)
   // -------------------------------------------------------------------------
-  githubReleases('nfse-nacional/nfse-php', ['NFS-e'], { nome: 'nfse-nacional/nfse-php - releases', prioridade: 'baixa' }),
-  githubReleases('OpenAC-Net/OpenAC.Net.NFSe.Nacional', ['NFS-e'], { nome: 'OpenAC NFSe Nacional - releases', prioridade: 'baixa' }),
-  githubReleases('akretion/nfelib', ['NF-e', 'MDF-e', 'NFS-e'], { nome: 'akretion/nfelib (bindings dos schemas) - releases', prioridade: 'baixa' }),
   {
     id: 'blog-tecnospeed',
     nome: 'Blog TecnoSpeed (agregador)',

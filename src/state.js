@@ -28,6 +28,19 @@ export function estadoVazio() {
   return { versao: VERSAO_ESTADO, fontes: {}, saude: {} };
 }
 
+/**
+ * Remove do estado as fontes que NÃO existem mais em sources.js (ex.: você apagou uma).
+ * Sem isso, o resumo semanal continuaria listando o histórico delas.
+ * Fontes só DESLIGADAS (enabled: false) continuam no sources.js e são preservadas.
+ * @returns {string[]} ids removidos
+ */
+export function removerFontesOrfas(estado, idsConhecidos) {
+  const removidas = Object.keys(estado.fontes).filter((id) => !idsConhecidos.has(id));
+  for (const id of removidas) delete estado.fontes[id];
+  for (const id of Object.keys(estado.saude)) if (!idsConhecidos.has(id)) delete estado.saude[id];
+  return removidas;
+}
+
 /** Lê o estado. Arquivo ausente, vazio ou corrompido => estado vazio (vira baseline silencioso). */
 export async function carregarEstado(arquivo) {
   try {
