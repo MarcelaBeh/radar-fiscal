@@ -212,6 +212,18 @@
           "tipo": "Notícia",
           "titulo": "Split payment no boleto: como CBS e IBS serão separados no pagamento do boleto",
           "visto": "2026-11-27"
+        },
+        "https://blog.tecnospeed.com.br/?p=37591": {
+          "data": "2026-12-01",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://blog.tecnospeed.com.br/locacao-de-bens-moveis-reforma-tributaria/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "Locação de bens móveis: o que muda com a Reforma Tributária e como preparar seu software?",
+          "visto": "2026-12-01"
         }
       }
     },
