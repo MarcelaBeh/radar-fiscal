@@ -147,6 +147,18 @@
           "titulo": "NFCom: Nota Técnica 2026.004 RTC – Valor Líquido, IBS/CBS e Composição do Preço",
           "visto": "2026-11-26"
         },
+        "https://blog.tecnospeed.com.br/?p=37009": {
+          "data": "2026-12-02",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/nt-rtc-2026-004-cte/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "CTe, CTE OS e GTVe: Nota Técnica 2026.004 RTC – Valor Líquido, Nova Contingência e Mudanças no CTe Simplificado",
+          "visto": "2026-12-02"
+        },
         "https://blog.tecnospeed.com.br/?p=37048": {
           "base": true,
           "data": "2026-11-13",
@@ -160,6 +172,18 @@
           "tipo": "Notícia",
           "titulo": "NFe e NFCe: Nota Técnica 2026.008 RTC – Valor Líquido do Produto",
           "visto": "2026-11-26"
+        },
+        "https://blog.tecnospeed.com.br/?p=37315": {
+          "data": "2026-12-02",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/nt-2026-005-cte-simples-nacional/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "CT-e, CTE-OS e GTV-e – Nota Técnica 2026.005 RTC – Simples Nacional",
+          "visto": "2026-12-02"
         },
         "https://blog.tecnospeed.com.br/?p=37345": {
           "base": true,
@@ -5804,6 +5828,37 @@
       }
     }
   },
-  "saude": {},
+  "saude": {
+    "nfe-informes": {
+      "desde": "2026-12-02",
+      "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
+      "falhas": 1
+    },
+    "nfe-informes-tecnicos": {
+      "desde": "2026-12-02",
+      "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
+      "falhas": 1
+    },
+    "nfe-notas-tecnicas": {
+      "desde": "2026-12-02",
+      "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
+      "falhas": 1
+    },
+    "nfe-schemas": {
+      "desde": "2026-12-02",
+      "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
+      "falhas": 1
+    },
+    "rtc-atos-rfb-cgibs": {
+      "desde": "2026-12-02",
+      "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
+      "falhas": 1
+    },
+    "rtc-atos-tecnicos-rfb-cgibs": {
+      "desde": "2026-12-02",
+      "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
+      "falhas": 1
+    }
+  },
   "versao": 1
 }
