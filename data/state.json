@@ -2930,6 +2930,18 @@
           "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-v1.04.01 - NT009 v1.01",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx",
+          "revisao": "anexovi leiautesrn rtc ibscbs v1 04 02 nt009 v1 02",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-v1.04.02 - NT009 v1.02",
+          "visto": "2026-12-03"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-00-00.xlsx": {
           "base": true,
           "data": null,
@@ -3098,6 +3110,18 @@
           "tipo": "Nota Técnica",
           "titulo": "Nota Técnica SE/CGNFS-e nº 008",
           "visto": "2026-11-26"
+        },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf": {
+          "data": "2026-10-23",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+          "revisao": "nota tecnica se cgnfs e n 009 versao 1 02 23 10 2026",
+          "rotulo": "",
+          "tipo": "Nota Técnica",
+          "titulo": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
+          "visto": "2026-12-03"
         },
         "/nfse/pt-br/nfs-e-via/documentacao-tecnica/notas-tecnicas/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf": {
           "base": true,
@@ -5832,32 +5856,32 @@
     "nfe-informes": {
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 1
+      "falhas": 2
     },
     "nfe-informes-tecnicos": {
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 1
+      "falhas": 2
     },
     "nfe-notas-tecnicas": {
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 1
+      "falhas": 2
     },
     "nfe-schemas": {
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 1
+      "falhas": 2
     },
     "rtc-atos-rfb-cgibs": {
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 1
+      "falhas": 2
     },
     "rtc-atos-tecnicos-rfb-cgibs": {
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 1
+      "falhas": 2
     }
   },
   "versao": 1
