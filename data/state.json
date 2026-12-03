@@ -5854,34 +5854,40 @@
   },
   "saude": {
     "nfe-informes": {
+      "alertado": true,
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 2
+      "falhas": 3
     },
     "nfe-informes-tecnicos": {
+      "alertado": true,
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 2
+      "falhas": 3
     },
     "nfe-notas-tecnicas": {
+      "alertado": true,
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 2
+      "falhas": 3
     },
     "nfe-schemas": {
+      "alertado": true,
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 2
+      "falhas": 3
     },
     "rtc-atos-rfb-cgibs": {
+      "alertado": true,
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 2
+      "falhas": 3
     },
     "rtc-atos-tecnicos-rfb-cgibs": {
+      "alertado": true,
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
-      "falhas": 2
+      "falhas": 3
     }
   },
   "versao": 1
