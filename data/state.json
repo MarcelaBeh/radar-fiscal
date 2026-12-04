@@ -3848,6 +3848,18 @@
           "tipo": "Aviso",
           "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
           "visto": "2026-11-26"
+        },
+        "3023": {
+          "data": "2026-12-04",
+          "docs": [
+            "MDF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/Mdfe/Avisos/3023",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Aviso",
+          "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+          "visto": "2026-12-04"
         }
       }
     },
@@ -4913,6 +4925,18 @@
           "tipo": "Aviso",
           "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
           "visto": "2026-11-26"
+        },
+        "3023": {
+          "data": "2026-12-04",
+          "docs": [
+            "NFC-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/Nfce/Avisos/3023",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Aviso",
+          "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+          "visto": "2026-12-04"
         }
       }
     },
@@ -5519,6 +5543,18 @@
           "tipo": "Aviso",
           "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
           "visto": "2026-11-26"
+        },
+        "3023": {
+          "data": "2026-12-04",
+          "docs": [
+            "NF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/Nfe/Avisos/3023",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Aviso",
+          "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+          "visto": "2026-12-04"
         }
       }
     },
