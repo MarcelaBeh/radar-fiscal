@@ -919,6 +919,19 @@
     },
     "gh-sped-nfe-commits": {
       "itens": {
+        "tag:github.com,2008:Grit::Commit/104d6e315258522c97ff08869d66fe379132375e": {
+          "data": "2026-12-05",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/104d6e315258522c97ff08869d66fe379132375e",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "test: quebra linha longa do teste de ordem gTribSN",
+          "visto": "2026-12-07"
+        },
         "tag:github.com,2008:Grit::Commit/1262dbe8fcfd9a31c0cca21dff7f772052caff18": {
           "base": true,
           "data": "2026-11-09",
@@ -1030,6 +1043,32 @@
           "tipo": "Commit nfephp",
           "titulo": "ajustes para os schemes PL_010h",
           "visto": "2026-11-26"
+        },
+        "tag:github.com,2008:Grit::Commit/dd41653f9c7b436432f9193951585faf6fdb92ed": {
+          "data": "2026-12-05",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/dd41653f9c7b436432f9193951585faf6fdb92ed",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "fix: gTribSN antes de gEstornoCred no IBSCBS do item (PL_010h)",
+          "visto": "2026-12-07"
+        },
+        "tag:github.com,2008:Grit::Commit/ded26897cb37f360be3eea49d916f96914a405ec": {
+          "data": "2026-11-28",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/ded26897cb37f360be3eea49d916f96914a405ec",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "fix: grupo de totais gTribSN some quando vIBSSN é zero (rejeição 1275)",
+          "visto": "2026-12-07"
         },
         "tag:github.com,2008:Grit::Commit/df7a0fee296c6b6bbe5da7b4c40cca28e74db98e": {
           "base": true,
@@ -3386,6 +3425,18 @@
           "tipo": "Notícia",
           "titulo": "Publicado o Perguntas e Respostas da NFS-e",
           "visto": "2026-11-26"
+        },
+        "/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro": {
+          "data": "2026-12-04",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 07 de dezembro",
+          "visto": "2026-12-07"
         },
         "/nfse/pt-br/noticias/secretaria-executiva-do-cgnfs-e-participa-de-homologacao-de-novas-funcionalidades-da-nota-fiscal-de-servico-eletronica-para-a-reforma-tributaria": {
           "base": true,
