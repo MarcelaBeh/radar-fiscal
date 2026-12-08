@@ -2478,6 +2478,18 @@
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção Restrita)",
           "visto": "2026-11-30"
+        },
+        "atualizacao-2026-12-07": {
+          "data": "2026-12-07",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
+          "revisao": "fdf3d70802",
+          "rotulo": "Produção",
+          "tipo": "Implantação",
+          "titulo": "NFS-e Nacional: implantação (Produção)",
+          "visto": "2026-12-08"
         }
       }
     },
@@ -2795,6 +2807,18 @@
           "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.01 20261124",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261208.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261208.xlsx",
+          "revisao": "anexo i sefin adn dps nfse snnfse producao restrita versao 1 02 20261208",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261208",
+          "visto": "2026-12-08"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-01-20261020.xlsx": {
           "base": true,
           "data": null,
@@ -2808,6 +2832,18 @@
           "titulo": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.01 20261020",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx",
+          "revisao": "anexo ii sefin adn pedregevt evt snnfse producao restrita versao 1 02 20261208",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.02 20261208",
+          "visto": "2026-12-08"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261124.zip": {
           "base": true,
           "data": null,
@@ -2820,6 +2856,18 @@
           "tipo": "Schema XML",
           "titulo": "Esquemas XSD Produção Restrita 20261124",
           "visto": "2026-11-26"
+        },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261208.zip": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261208.zip",
+          "revisao": "esquemas xsd producao restrita 20261208",
+          "rotulo": "",
+          "tipo": "Schema XML",
+          "titulo": "Esquemas XSD Produção Restrita 20261208",
+          "visto": "2026-12-08"
         },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/guia-utilizacao-do-man-v1-00-08abr2026.pdf": {
           "base": true,
@@ -2886,6 +2934,18 @@
           "titulo": "Manual dos Municípios API Emissor Público versão 1.2 20261123",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx",
+          "revisao": "anexo vii indop ibscbs versao 1 03 00",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "Anexo VII IndOp IBSCBS versão 1.03.00",
+          "visto": "2026-12-08"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf": {
           "base": true,
           "data": null,
@@ -2898,6 +2958,18 @@
           "tipo": "Nota Técnica",
           "titulo": "Nota Técnica SE/CGNFS-e nº 009",
           "visto": "2026-11-26"
+        },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+          "revisao": "nota tecnica se cgnfs e n 009 v1 02",
+          "rotulo": "",
+          "tipo": "Nota Técnica",
+          "titulo": "Nota Técnica SE/CGNFS-e nº 009 v1.02",
+          "visto": "2026-12-08"
         }
       }
     },
