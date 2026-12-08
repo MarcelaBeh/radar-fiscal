@@ -1056,6 +1056,19 @@
           "titulo": "ajustes para os schemes PL_010h",
           "visto": "2026-11-26"
         },
+        "tag:github.com,2008:Grit::Commit/cb426f2d8d4245a040fbe3c3c32fa180fe139534": {
+          "data": "2026-12-06",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/cb426f2d8d4245a040fbe3c3c32fa180fe139534",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "fix(rtc): endurecer gPgtoVinc e evento 110300 (NT 2026.006)",
+          "visto": "2026-12-08"
+        },
         "tag:github.com,2008:Grit::Commit/dd41653f9c7b436432f9193951585faf6fdb92ed": {
           "data": "2026-12-05",
           "docs": [
