@@ -2485,44 +2485,63 @@
             "NFS-e"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
-          "revisao": "fdf3d70802",
+          "revisao": "f59b8cb803",
+          "rotulo": "Produção Restrita",
+          "tipo": "Implantação",
+          "titulo": "NFS-e Nacional: implantação (Produção Restrita)",
+          "visto": "2026-12-09"
+        },
+        "atualizacao-2026-12-08": {
+          "data": "2026-12-08",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes",
+          "revisao": "b6264cd860",
           "rotulo": "Produção",
           "tipo": "Implantação",
           "titulo": "NFS-e Nacional: implantação (Produção)",
-          "visto": "2026-12-08"
+          "visto": "2026-12-09"
         }
       }
     },
     "nfse-doc-apis": {
       "itens": {
         "pagina": {
-          "base": true,
           "data": null,
           "docs": [
             "NFS-e"
           ],
           "linhas": [
+            "",
+            "",
             "adn",
+            "ambiente 1 v1 01",
+            "ambiente 1 v1 01",
+            "ambiente 1 v1 01",
+            "ambiente 1 v1 01",
+            "ambiente 2 v1 02 releases 1 2 e 3",
+            "ambiente 2 v1 02 releases 1 2 e 3",
             "cnc",
-            "danfse",
+            "enderecos das apis e dos sistemas da nfs",
             "homologacao testes",
             "https adn nfse gov br cnc consulta docs ",
             "https adn nfse gov br cnc docs index htm",
             "https adn nfse gov br cnc municipio docs",
             "https adn nfse gov br contribuintes docs",
-            "https adn nfse gov br danfse docs index ",
             "https adn nfse gov br docs index html",
             "https adn nfse gov br municipios docs in",
             "https adn nfse gov br parametrizacao doc",
+            "https adn nfse gov br v2 docs index html",
             "https adn producaorestrita nfse gov br c",
             "https adn producaorestrita nfse gov br c",
             "https adn producaorestrita nfse gov br c",
             "https adn producaorestrita nfse gov br c",
-            "https adn producaorestrita nfse gov br d",
             "https adn producaorestrita nfse gov br d",
             "https adn producaorestrita nfse gov br m",
             "https adn producaorestrita nfse gov br p",
             "https sefin nfse gov br sefinnacional do",
+            "https sefin nfse gov br v2 docs index",
             "https sefin producaorestrita nfse gov br",
             "https www nfse gov br painelmunicipal lo",
             "https www producaorestrita nfse gov br p",
@@ -2530,14 +2549,15 @@
             "parametros municipais",
             "producao",
             "producao restrita",
-            "sefin nacional"
+            "sefin nacional",
+            "sistema"
           ],
           "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao",
-          "revisao": "0ecb57a914",
+          "revisao": "bb75178cfa",
           "rotulo": "",
           "tipo": "Documentação",
           "titulo": "NFS-e Nacional: a página de APIs foi atualizada (nova API ou ambiente)",
-          "visto": "2026-11-26"
+          "visto": "2026-12-09"
         }
       }
     },
@@ -2595,6 +2615,18 @@
           "titulo": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.01",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-i-sefin-adn-dps-nfse-snnfse-v1.02-20261208.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-i-sefin-adn-dps-nfse-snnfse-v1.02-20261208.xlsx",
+          "revisao": "anexo i sefin adn dps nfse snnfse v1 02",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
+          "visto": "2026-12-09"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.01-20260122.xlsx": {
           "base": true,
           "data": null,
@@ -2607,6 +2639,18 @@
           "tipo": "Documentação",
           "titulo": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.01",
           "visto": "2026-11-26"
+        },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.02-20261208.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.02-20261208.xlsx",
+          "revisao": "anexo ii sefin adn pedregevt evt snnfse v1 02",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.02",
+          "visto": "2026-12-09"
         },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-iii-cnc-snnfse-v1.00-20251216.xlsx": {
           "base": true,
@@ -2660,6 +2704,18 @@
           "titulo": "NFSe-ESQUEMAS_XSD-v1.01",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.02-20261208.zip": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.02-20261208.zip",
+          "revisao": "nfse esquemas xsd v1 02",
+          "rotulo": "",
+          "tipo": "Schema XML",
+          "titulo": "NFSe-ESQUEMAS_XSD-v1.02",
+          "visto": "2026-12-09"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-ern-v1.3-20261031.pdf": {
           "base": true,
           "data": null,
@@ -2673,6 +2729,18 @@
           "titulo": "Guia do Emissor Público Nacional Web",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf",
+          "revisao": "guia do emissor publico nacional web",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "Guia do Emissor Público Nacional Web",
+          "visto": "2026-12-09"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-painel-administrativo-municipal-snnfse-v1.2-20251001.pdf": {
           "base": true,
           "data": null,
@@ -2685,6 +2753,18 @@
           "tipo": "Documentação",
           "titulo": "Guia do Painel Administrativo Municipal",
           "visto": "2026-11-26"
+        },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-painel-administrativo-municipal-snnfse-v1.4-20261208.pdf": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-painel-administrativo-municipal-snnfse-v1.4-20261208.pdf",
+          "revisao": "guia do painel administrativo municipal",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "Guia do Painel Administrativo Municipal",
+          "visto": "2026-12-09"
         },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-api-adn-snnfse-v1-1-20261103.pdf": {
           "base": true,
@@ -3534,6 +3614,18 @@
           "tipo": "Notícia",
           "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 07 de dezembro",
           "visto": "2026-12-07"
+        },
+        "/nfse/pt-br/noticias/releases-1-2-e-3-em-producao": {
+          "data": "2026-12-08",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-em-producao",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
+          "visto": "2026-12-09"
         },
         "/nfse/pt-br/noticias/secretaria-executiva-do-cgnfs-e-participa-de-homologacao-de-novas-funcionalidades-da-nota-fiscal-de-servico-eletronica-para-a-reforma-tributaria": {
           "base": true,
