@@ -185,6 +185,18 @@
           "titulo": "NFe e NFCe: Nota Técnica 2026.008 RTC – Valor Líquido do Produto",
           "visto": "2026-11-26"
         },
+        "https://blog.tecnospeed.com.br/?p=37051": {
+          "data": "2026-12-09",
+          "docs": [
+            "NF-e"
+          ],
+          "link": "https://blog.tecnospeed.com.br/nt-2026-010-danfe-reforma-tributaria/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "NF-e: Nota Técnica 2026.010 – Novo Leiaute do DANFE para a Reforma Tributária",
+          "visto": "2026-12-09"
+        },
         "https://blog.tecnospeed.com.br/?p=37315": {
           "data": "2026-12-02",
           "docs": [
@@ -958,6 +970,19 @@
           "titulo": "Permite o cancelamento de evento 110001 para NF-e e NFC-e.",
           "visto": "2026-11-26"
         },
+        "tag:github.com,2008:Grit::Commit/13e9781bdc0e6c935afde8800a36fc6b436c94fa": {
+          "data": "2026-12-09",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/13e9781bdc0e6c935afde8800a36fc6b436c94fa",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "add PL_010i",
+          "visto": "2026-12-09"
+        },
         "tag:github.com,2008:Grit::Commit/2eff33cc775a1cee4e6b3ec431207226c5501ab9": {
           "base": true,
           "data": "2026-11-23",
@@ -985,6 +1010,19 @@
           "tipo": "Commit nfephp",
           "titulo": "inclusão dos schemes PL_010h",
           "visto": "2026-11-26"
+        },
+        "tag:github.com,2008:Grit::Commit/555bb5ae0f27c75709da515e7dc0b64fb8c0ae58": {
+          "data": "2026-12-08",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/555bb5ae0f27c75709da515e7dc0b64fb8c0ae58",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "add PL_010i",
+          "visto": "2026-12-09"
         },
         "tag:github.com,2008:Grit::Commit/6402dba2feb1d5a058083953eec41d0355940df3": {
           "base": true,
