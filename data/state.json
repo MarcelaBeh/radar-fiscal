@@ -272,6 +272,18 @@
           "tipo": "Notícia",
           "titulo": "Locação de bens móveis: o que muda com a Reforma Tributária e como preparar seu software?",
           "visto": "2026-12-01"
+        },
+        "https://blog.tecnospeed.com.br/?p=37701": {
+          "data": "2026-12-10",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/ia-na-area-fiscal/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "Como usar IA na área fiscal para escalar a gestão e preparar seu ERP para a Reforma Tributária?",
+          "visto": "2026-12-10"
         }
       }
     },
@@ -2729,6 +2741,18 @@
           "titulo": "ANEXO_V-PAINEL_ADM_MUNICIPAL-SNNFSe-v1.00",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_i-sefin_adn-dps_nfse-snnfse-v1-02-20261210.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_i-sefin_adn-dps_nfse-snnfse-v1-02-20261210.xlsx",
+          "revisao": "anexo i sefin adn dps nfse snnfse v1 02",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
+          "visto": "2026-12-10"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.01-20260209.zip": {
           "base": true,
           "data": null,
@@ -2936,6 +2960,18 @@
           "tipo": "Documentação",
           "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261208",
           "visto": "2026-12-08"
+        },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261210.xlsx": {
+          "data": null,
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261210.xlsx",
+          "revisao": "anexo i sefin adn dps nfse snnfse producao restrita versao 1 02 20261210",
+          "rotulo": "",
+          "tipo": "Documentação",
+          "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261210",
+          "visto": "2026-12-10"
         },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-01-20261020.xlsx": {
           "base": true,
