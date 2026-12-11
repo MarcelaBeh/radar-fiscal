@@ -3401,6 +3401,18 @@
           "titulo": "Nota Técnica SE/CGNFS-e nº 008",
           "visto": "2026-11-26"
         },
+        "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf": {
+          "data": "2026-12-02",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
+          "revisao": "nota tecnica se cgnfs e n 008 versao 1 3 02 12 2026",
+          "rotulo": "",
+          "tipo": "Nota Técnica",
+          "titulo": "Nota Técnica SE/CGNFS-e nº 008 versão 1.3 (02/12/2026)",
+          "visto": "2026-12-11"
+        },
         "/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf": {
           "data": "2026-10-23",
           "docs": [
