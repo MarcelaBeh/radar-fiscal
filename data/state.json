@@ -1091,6 +1091,19 @@
           "titulo": "Ajuste evento vinculo pgto",
           "visto": "2026-11-26"
         },
+        "tag:github.com,2008:Grit::Commit/ab73373d6c269ddc78f0454f1fa7dbc8808ddc2c": {
+          "data": "2026-12-11",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/ab73373d6c269ddc78f0454f1fa7dbc8808ddc2c",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "Corrige emissão de indBemMovelUsado para valores 2 e 3.",
+          "visto": "2026-12-14"
+        },
         "tag:github.com,2008:Grit::Commit/b0eee32ea56ea0dd24a436656011bbb7448a4d11": {
           "base": true,
           "data": "2026-11-09",
