@@ -119,6 +119,18 @@
           "titulo": "NFGas: Saiba tudo sobre a nova Nota Fiscal Eletrônica para o setor de gás canalizado",
           "visto": "2026-11-26"
         },
+        "https://blog.tecnospeed.com.br/?p=35117": {
+          "data": "2026-12-14",
+          "docs": [
+            "NFS-e"
+          ],
+          "link": "https://blog.tecnospeed.com.br/nt-008-2026-novo-padrao-tecnico-do-danfse/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "NFS-e Nacional: NT 008/2026 – Estabelece novo padrão técnico do DANFSe",
+          "visto": "2026-12-14"
+        },
         "https://blog.tecnospeed.com.br/?p=35384": {
           "base": true,
           "data": "2026-11-13",
@@ -6276,6 +6288,36 @@
       "desde": "2026-12-02",
       "erro": "TLS: certificado não confiável (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Se a fonte for oficial, use http: { relaxedTls: true } em sources.js",
       "falhas": 3
+    },
+    "nfse-atualizacoes": {
+      "desde": "2026-12-14",
+      "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
+      "falhas": 1
+    },
+    "nfse-doc-apis": {
+      "desde": "2026-12-14",
+      "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
+      "falhas": 1
+    },
+    "nfse-doc-atual": {
+      "desde": "2026-12-14",
+      "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
+      "falhas": 1
+    },
+    "nfse-doc-restrita": {
+      "desde": "2026-12-14",
+      "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
+      "falhas": 1
+    },
+    "nfse-doc-rtc": {
+      "desde": "2026-12-14",
+      "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
+      "falhas": 1
+    },
+    "nfse-noticias": {
+      "desde": "2026-12-14",
+      "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
+      "falhas": 1
     },
     "rtc-atos-rfb-cgibs": {
       "alertado": true,
