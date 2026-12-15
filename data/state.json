@@ -6290,34 +6290,40 @@
       "falhas": 3
     },
     "nfse-atualizacoes": {
+      "alertado": true,
       "desde": "2026-12-14",
       "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
-      "falhas": 2
+      "falhas": 3
     },
     "nfse-doc-apis": {
+      "alertado": true,
       "desde": "2026-12-14",
       "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
-      "falhas": 2
+      "falhas": 3
     },
     "nfse-doc-atual": {
+      "alertado": true,
       "desde": "2026-12-14",
       "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
-      "falhas": 2
+      "falhas": 3
     },
     "nfse-doc-restrita": {
+      "alertado": true,
       "desde": "2026-12-14",
       "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
-      "falhas": 2
+      "falhas": 3
     },
     "nfse-doc-rtc": {
+      "alertado": true,
       "desde": "2026-12-14",
       "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
-      "falhas": 2
+      "falhas": 3
     },
     "nfse-noticias": {
+      "alertado": true,
       "desde": "2026-12-14",
       "erro": "extrator devolveu 0 item(ns) (mínimo 1): a página mudou de estrutura ou o acesso foi bloqueado",
-      "falhas": 2
+      "falhas": 3
     },
     "rtc-atos-rfb-cgibs": {
       "alertado": true,
