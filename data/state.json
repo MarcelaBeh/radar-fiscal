@@ -1101,6 +1101,32 @@
           "titulo": "Permite o evento 110300 para NF-e e NFC-e.",
           "visto": "2026-11-26"
         },
+        "tag:github.com,2008:Grit::Commit/69bf5f7b045ddb7e82500ede87e50bcba3ae6aab": {
+          "data": "2026-12-15",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/69bf5f7b045ddb7e82500ede87e50bcba3ae6aab",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "ajustes referentes aos eventos",
+          "visto": "2026-12-16"
+        },
+        "tag:github.com,2008:Grit::Commit/936ab62c819e33cc3f2f6ff0a0d6c173ad0b3e6f": {
+          "data": "2026-12-15",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/936ab62c819e33cc3f2f6ff0a0d6c173ad0b3e6f",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "eventos RTC ajustes, remoção e testes estáticos",
+          "visto": "2026-12-16"
+        },
         "tag:github.com,2008:Grit::Commit/9c566581818f62696d5ceb3ecde0c16922993389": {
           "base": true,
           "data": "2026-11-13",
@@ -1236,6 +1262,19 @@
           "tipo": "Commit nfephp",
           "titulo": "docs: documenta vUnComLiq, vProdLiq e vProdLiqTot (NT2026.008) no Mak…",
           "visto": "2026-11-26"
+        },
+        "tag:github.com,2008:Grit::Commit/f8c9709f78eb234333ee41931f4f94101ac532f5": {
+          "data": "2026-12-14",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/f8c9709f78eb234333ee41931f4f94101ac532f5",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "eventos RTC ajustes e inclusão de novos",
+          "visto": "2026-12-16"
         }
       }
     },
