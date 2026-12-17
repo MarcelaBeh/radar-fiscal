@@ -6304,6 +6304,11 @@
     }
   },
   "saude": {
+    "blog-tecnospeed": {
+      "desde": "2026-12-17",
+      "erro": "timeout após 25s",
+      "falhas": 1
+    },
     "nfe-informes": {
       "alertado": true,
       "desde": "2026-12-02",
