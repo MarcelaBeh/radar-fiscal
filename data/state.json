@@ -898,6 +898,18 @@
           "titulo": "sped-nfe v5.2.12",
           "visto": "2026-12-14"
         },
+        "tag:github.com,2008:Repository/39446330/v5.2.13": {
+          "data": "2026-12-15",
+          "docs": [
+            "NF-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/releases/tag/v5.2.13",
+          "revisao": "",
+          "rotulo": "v5.2.13",
+          "tipo": "Release nfephp",
+          "titulo": "sped-nfe v5.2.13",
+          "visto": "2026-12-18"
+        },
         "tag:github.com,2008:Repository/39446330/v5.2.2": {
           "base": true,
           "data": "2025-12-19",
