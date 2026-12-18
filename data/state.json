@@ -55,6 +55,18 @@
           "titulo": "NF-e e NFC-e: Nota Técnica 2026.011 – Eventos da Reforma Tributária do Consumo",
           "visto": "2026-12-11"
         },
+        "https://blog.tecnospeed.com.br/?p=32169": {
+          "data": "2026-12-18",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/dere-nova-obrigacao-acessoria/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "DeRE: Conheça a nova obrigação acessória da Reforma Tributária",
+          "visto": "2026-12-18"
+        },
         "https://blog.tecnospeed.com.br/?p=32840": {
           "base": true,
           "data": "2026-11-24",
@@ -1139,6 +1151,19 @@
           "tipo": "Commit nfephp",
           "titulo": "ajustes referentes aos eventos",
           "visto": "2026-12-16"
+        },
+        "tag:github.com,2008:Grit::Commit/90662268a2225a46c7aa0e695dd997d65c61e4ee": {
+          "data": "2026-12-18",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/90662268a2225a46c7aa0e695dd997d65c61e4ee",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "fix: emite gIBSSN quando pIBSSN é zero",
+          "visto": "2026-12-18"
         },
         "tag:github.com,2008:Grit::Commit/936ab62c819e33cc3f2f6ff0a0d6c173ad0b3e6f": {
           "data": "2026-12-15",
