@@ -473,6 +473,20 @@
           "titulo": "sped-common v5.1.18",
           "visto": "2026-11-26"
         },
+        "tag:github.com,2008:Repository/39446043/v5.1.19": {
+          "data": "2026-12-21",
+          "docs": [
+            "NF-e",
+            "NFC-e",
+            "MDF-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-common/releases/tag/v5.1.19",
+          "revisao": "",
+          "rotulo": "v5.1.19",
+          "tipo": "Release nfephp",
+          "titulo": "sped-common v5.1.19",
+          "visto": "2026-12-21"
+        },
         "tag:github.com,2008:Repository/39446043/v5.1.9": {
           "base": true,
           "data": "2023-06-01",
@@ -948,6 +962,18 @@
           "titulo": "sped-nfe v5.2.13",
           "visto": "2026-12-18"
         },
+        "tag:github.com,2008:Repository/39446330/v5.2.14": {
+          "data": "2026-12-21",
+          "docs": [
+            "NF-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/releases/tag/v5.2.14",
+          "revisao": "",
+          "rotulo": "v5.2.14",
+          "tipo": "Release nfephp",
+          "titulo": "sped-nfe v5.2.14",
+          "visto": "2026-12-21"
+        },
         "tag:github.com,2008:Repository/39446330/v5.2.2": {
           "base": true,
           "data": "2025-12-19",
@@ -1056,6 +1082,19 @@
     },
     "gh-sped-nfe-commits": {
       "itens": {
+        "tag:github.com,2008:Grit::Commit/05b7a1bfb369796fea5778154a91d651d383377a": {
+          "data": "2026-12-21",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/05b7a1bfb369796fea5778154a91d651d383377a",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "feat(txt): suporta gRedBC (UB16a) e gTribSN (UB124) no parser TXT LOC…",
+          "visto": "2026-12-21"
+        },
         "tag:github.com,2008:Grit::Commit/104d6e315258522c97ff08869d66fe379132375e": {
           "data": "2026-12-05",
           "docs": [
@@ -1178,6 +1217,19 @@
           "titulo": "ajustes referentes aos eventos",
           "visto": "2026-12-16"
         },
+        "tag:github.com,2008:Grit::Commit/6fe05e97e7df25ef0b7ed57d7bdcc1386096fad8": {
+          "data": "2026-12-20",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/6fe05e97e7df25ef0b7ed57d7bdcc1386096fad8",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "fix: corrige condição do gRedBC para redução de base da CBS",
+          "visto": "2026-12-21"
+        },
         "tag:github.com,2008:Grit::Commit/90662268a2225a46c7aa0e695dd997d65c61e4ee": {
           "data": "2026-12-18",
           "docs": [
@@ -1271,6 +1323,19 @@
           "tipo": "Commit nfephp",
           "titulo": "fix(rtc): endurecer gPgtoVinc e evento 110300 (NT 2026.006)",
           "visto": "2026-12-08"
+        },
+        "tag:github.com,2008:Grit::Commit/d903cca3ee671e028777af58a16d0f7aa0330664": {
+          "data": "2026-12-17",
+          "docs": [
+            "NF-e",
+            "NFC-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-nfe/commit/d903cca3ee671e028777af58a16d0f7aa0330664",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Commit nfephp",
+          "titulo": "vItem/vNFTot: ano pela data de emissão (dhEmi) e correções no método …",
+          "visto": "2026-12-21"
         },
         "tag:github.com,2008:Grit::Commit/dd41653f9c7b436432f9193951585faf6fdb92ed": {
           "data": "2026-12-05",
