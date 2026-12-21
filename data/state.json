@@ -156,6 +156,18 @@
           "titulo": "NFS-e Nacional NT 009: Novas adequações para a Reforma Tributária!",
           "visto": "2026-11-26"
         },
+        "https://blog.tecnospeed.com.br/?p=36040": {
+          "data": "2026-12-18",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/programa-nacional-de-conformidade-tributaria/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "PNCT: Entenda a importância do Programa Nacional de Conformidade Tributária",
+          "visto": "2026-12-21"
+        },
         "https://blog.tecnospeed.com.br/?p=36114": {
           "base": true,
           "data": "2026-11-13",
@@ -641,6 +653,20 @@
           "tipo": "Release nfephp",
           "titulo": "sped-da v1.2.0",
           "visto": "2026-12-17"
+        },
+        "tag:github.com,2008:Repository/50686709/v1.2.1": {
+          "data": "2026-12-19",
+          "docs": [
+            "NF-e",
+            "NFC-e",
+            "MDF-e"
+          ],
+          "link": "https://github.com/nfephp-org/sped-da/releases/tag/v1.2.1",
+          "revisao": "",
+          "rotulo": "v1.2.1",
+          "tipo": "Release nfephp",
+          "titulo": "sped-da v1.2.1",
+          "visto": "2026-12-21"
         }
       }
     },
