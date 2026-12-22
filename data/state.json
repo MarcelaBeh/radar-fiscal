@@ -6449,7 +6449,7 @@
     "blog-tecnospeed": {
       "desde": "2026-12-22",
       "erro": "timeout após 25s",
-      "falhas": 1
+      "falhas": 2
     },
     "nfe-informes": {
       "alertado": true,
