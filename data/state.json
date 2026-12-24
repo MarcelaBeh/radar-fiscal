@@ -4485,6 +4485,30 @@
           "titulo": "Tabela de Código de Classificação Tributária da RT",
           "visto": "2026-12-24"
         },
+        "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT%202026.002%20v.2.00%20-%20Aliquotas%20da%20CBS.xlsx": {
+          "data": "2026-12-24",
+          "docs": [
+            "MDF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT%202026.002%20v.2.00%20-%20Aliquotas%20da%20CBS.xlsx",
+          "revisao": "2026-12-24|tabela de aliquotas da cbs",
+          "rotulo": "",
+          "tipo": "Tabela",
+          "titulo": "Tabela de Aliquotas da CBS",
+          "visto": "2026-12-24"
+        },
+        "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT%202026.005%20v.1.00%20-%20Redutor%20de%20Compras%20Governamentais%20para%20CBS.xlsx": {
+          "data": "2026-12-24",
+          "docs": [
+            "MDF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT%202026.005%20v.1.00%20-%20Redutor%20de%20Compras%20Governamentais%20para%20CBS.xlsx",
+          "revisao": "2026-12-24|tabela de redutor de compras governamentais",
+          "rotulo": "",
+          "tipo": "Tabela",
+          "titulo": "Tabela de Redutor de Compras governamentais",
+          "visto": "2026-12-24"
+        },
         "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=Tabela%20IT%202025.002%20v.1.71%20-%20cClassTrib.xlsx": {
           "base": true,
           "data": "2026-10-30",
@@ -4548,6 +4572,30 @@
           "tipo": "Informe Técnico",
           "titulo": "Informe Técnico 2026.001 v1.01 - Tabela de Meios de Pagamento para Vinculação com o Split",
           "visto": "2026-11-26"
+        },
+        "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.002%20v.2.00%20-%20Tabela%20de%20Aliquotas%20da%20CBS.pdf": {
+          "data": "2026-12-24",
+          "docs": [
+            "MDF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.002%20v.2.00%20-%20Tabela%20de%20Aliquotas%20da%20CBS.pdf",
+          "revisao": "2026-12-24|informe tecnico 2026 002 v2 00",
+          "rotulo": "",
+          "tipo": "Informe Técnico",
+          "titulo": "Informe Técnico 2026.002 v2.00",
+          "visto": "2026-12-24"
+        },
+        "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.005%20v.1.00%20-%20Tabela%20de%20Redutor%20de%20Compras%20Governamentais%20para%20CBS.pdf": {
+          "data": "2026-12-24",
+          "docs": [
+            "MDF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.005%20v.1.00%20-%20Tabela%20de%20Redutor%20de%20Compras%20Governamentais%20para%20CBS.pdf",
+          "revisao": "2026-12-24|informe tecnico 2026 005 v1 00",
+          "rotulo": "",
+          "tipo": "Informe Técnico",
+          "titulo": "Informe Técnico 2026.005 v1.00",
+          "visto": "2026-12-24"
         },
         "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT2024.002v1.11%20-%20Atualiza%20Tabela%20Meios%20de%20Pagamento%20-%2004032026.pdf": {
           "base": true,
