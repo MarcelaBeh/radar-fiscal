@@ -4473,6 +4473,18 @@
           "titulo": "Tabela de Códigos de Crédito Presumido",
           "visto": "2026-11-26"
         },
+        "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT%202025.002%20v.1.80%20-%20cClassTrib.xlsx": {
+          "data": "2026-12-23",
+          "docs": [
+            "MDF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT%202025.002%20v.1.80%20-%20cClassTrib.xlsx",
+          "revisao": "2026-12-23|tabela de codigo de classificacao tributaria da rt",
+          "rotulo": "",
+          "tipo": "Tabela",
+          "titulo": "Tabela de Código de Classificação Tributária da RT",
+          "visto": "2026-12-24"
+        },
         "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=Tabela%20IT%202025.002%20v.1.71%20-%20cClassTrib.xlsx": {
           "base": true,
           "data": "2026-10-30",
@@ -4511,6 +4523,18 @@
           "tipo": "Informe Técnico",
           "titulo": "IT 2025.002 RT Tabela de Classificação Tributária v1.71",
           "visto": "2026-11-26"
+        },
+        "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202025.002%20v.1.80%20-%20Tabelas%20de%20Classifica%C3%A7%C3%A3o%20do%20IBS%20e%20da%20CBS.pdf": {
+          "data": "2026-12-23",
+          "docs": [
+            "MDF-e"
+          ],
+          "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202025.002%20v.1.80%20-%20Tabelas%20de%20Classifica%C3%A7%C3%A3o%20do%20IBS%20e%20da%20CBS.pdf",
+          "revisao": "2026-12-23|it 2025 002 rt tabela de classificacao tributaria v1 80",
+          "rotulo": "",
+          "tipo": "Informe Técnico",
+          "titulo": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
+          "visto": "2026-12-24"
         },
         "/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.001%20v.1.01%20-%20Tabelas%20de%20Meios%20de%20Pagamento%20para%20Vincula%C3%A7%C3%A3o%20com%20o%20Split.pdf": {
           "base": true,
