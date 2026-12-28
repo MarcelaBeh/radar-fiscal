@@ -371,6 +371,18 @@
           "tipo": "Notícia",
           "titulo": "NF-e e NFC-e: Nota Técnica 2026.013 RTC – Adequações do Imposto Seletivo",
           "visto": "2026-12-23"
+        },
+        "https://blog.tecnospeed.com.br/?p=37864": {
+          "data": "2026-12-27",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/split-payment-na-pratica-o-desafio-da-conciliacao-bancaria/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "Split payment na prática: o desafio da conciliação bancária",
+          "visto": "2026-12-28"
         }
       }
     },
