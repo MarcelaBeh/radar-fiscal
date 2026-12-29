@@ -408,6 +408,18 @@
           "tipo": "Notícia",
           "titulo": "Split payment na prática: o desafio da conciliação bancária",
           "visto": "2026-12-28"
+        },
+        "https://blog.tecnospeed.com.br/?p=37902": {
+          "data": "2026-12-29",
+          "docs": [
+            "Geral"
+          ],
+          "link": "https://blog.tecnospeed.com.br/informe-tecnico-2026-002-tabela-de-aliquotas-da-cbs/",
+          "revisao": "",
+          "rotulo": "",
+          "tipo": "Notícia",
+          "titulo": "Informe Técnico 2026.002: Tabela de alíquotas da CBS",
+          "visto": "2026-12-29"
         }
       }
     },
